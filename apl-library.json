@@ -1,0 +1,20 @@
+{
+  "name": "xtce2py",
+  "package": "xtce2py",
+  "version": "1.0.0",
+  "title": "مكتبة xtce2py — مكتبة xtce2py للغة APL للغة APL",
+  "description": "مكتبة xtce2py للغة APL. كلمات عربية للغة APL تلف حزمة xtce2py.",
+  "entry": "xtce2py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xtce2py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xtce2py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xtce2py"
+}
