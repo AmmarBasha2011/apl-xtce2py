@@ -3,7 +3,7 @@
  "package": "xtce2py",
  "version": "1.0.0",
  "title": "مكتبة xtce2py للغة APL",
- "description": "مكتبة xtce2py للغة APL. كلمات عربية للغة APL تلف حزمة xtce2py.",
+ "description": "توليد أدوات بايثون من ملفات XTCE بأسماء عربية: الحزم والإعداد.",
  "entry": "xtce2py_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
