@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة xtce2py للغة APL
 
 مكتبة xtce2py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xtce2py`.
